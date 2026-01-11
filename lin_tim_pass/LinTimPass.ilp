@@ -1,0 +1,11 @@
+\ Model _copy
+\ LP format - for model browsing. Use MPS format to capture full model detail.
+\ Signature: 0x833cd2eb38395e01
+Minimize
+ 
+Subject To
+ lower_freq_1: f_(1,>,1/1) + f_(2,>,1/1) >= 3
+Bounds
+Binaries
+ f_(1,>,1/1) f_(2,>,1/1)
+End

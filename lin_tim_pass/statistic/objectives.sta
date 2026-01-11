@@ -1,0 +1,10 @@
+sum drive distance vehicles full; 373250.0
+sum line cost; 0
+sum passenger travel time; 188190
+sum passenger drive time; 182361
+sum passenger wait time; 1380
+sum passenger transfer time; 4449
+sum penalty changing time slices; 0
+number of transfers; 879
+percieved travel time; 4395.0
+Total value: 752460.0

@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+pydantic
+redis
+requests
+playwright
+python-dotenv
+openai
+loguru
+pymongo
+dnspython
