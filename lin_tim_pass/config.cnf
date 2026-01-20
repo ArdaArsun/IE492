@@ -1132,6 +1132,13 @@ tim_pass_choose_routed_od_pairs; POTENTIAL
 tim_pass_timelimit; 3600
 tim_pass_mip_gap; -1
 tim_pass_write_lp_file; false
+gen_conversion_length; 1
+ean_default_minimal_waiting_time; 0
+ean_default_maximal_waiting_time; 61
+ean_default_minimal_change_time; 3
+ean_default_maximal_change_time; 182
+period_length; 180
+gen_vehicle_speed; 200
 # LIN_TIM_PASS
 lin_tim_pass_use_preprocessing; true
 lin_tim_pass_add_fixed_passenger_paths; true
